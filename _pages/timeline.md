@@ -77,7 +77,7 @@ redirect_from:
   <div class="timeline-entry">
     <div class="timeline-date">May 2017–July 2020</div>
     <h3><a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a> · Undergraduate Researcher</h3>
-    <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Avijit Maji</a> and Nagendra Velaga</div>
+    <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Avijit Maji</a> and <a href="https://scholar.google.com/citations?user=lGeaDAUAAAAJ&hl=en" target="_blank" rel="noopener">Nagendra Velaga</a></div>
     <p>Developed machine learning models for vehicle trajectory prediction conditional on roadway geometry and neighboring-vehicle interactions. Developed and calibrated simulation environments to investigate vehicle dynamics, the influence of driving behavior and local interactions on traffic flow, merging patterns, and shockwave propagation.</p>
     <p>Undergraduate thesis: <em>Machine Learning for Vehicle Trajectory Prediction on Highway Curves.</em></p>
     <p class="project-links"><a href="/projects/#vehicle-behavior">Trajectory prediction →</a> · <a href="/projects/#traffic-simulation">Simulation studies →</a></p>
