@@ -11,72 +11,83 @@ redirect_from:
 <div class="timeline experience-timeline">
 
   <div class="timeline-entry">
-    <div class="timeline-date">May 2026–present</div>
-    <h3>Independent Researcher</h3>
-    <p>Designed a layerwise study of high-confidence errors in tabular foundation models, including the pipeline needed to extract and compare internal representations across TabPFN, TabICL, and TabDPT. Developed reliability measures based on class support, nearest-neighbor structure, and class geometry, with confidence matching, permutation tests, and cross-model controls.</p>
-    <p class="project-links"><a href="/projects/#reliability-in-tabular-foundation-models">Tabular reliability project →</a></p>
-  </div>
+    <div class="timeline-date">January 2026–Present</div>
+    <h3>Research Collaborations</h3>
+    <p>Research in machine learning foundations, optimization dynamics, representation learning, and reliable machine learning.</p>
 
-  <div class="timeline-entry">
-    <div class="timeline-date">March 2026–present</div>
-    <h3><a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a> · Research Collaborator</h3>
-    <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Avijit Maji</a></div>
-    <p>Formulated tuning gain and optimizer sensitivity as separate pre-HPO prediction problems and developed a data-complexity-based approach for studying both. Designed the experimental pipeline and led the analysis, interpretation, and preparation of a manuscript for journal submission.</p>
-    <p class="project-links"><a href="/projects/#before-you-tune">HPO project →</a></p>
+    <p style="margin-bottom: 0.6rem;">
+      <strong><a href="/projects/#multi-hop-icl">Emergence of Multi-Hop In-Context Learning</a></strong><br>
+      <span class="entry-meta">With <a href="https://sites.google.com/site/yangyaoqingcmu/home">Yaoqing Yang</a> · Dartmouth College · October 2026–Present</span>
+    </p>
+
+    <p style="margin-bottom: 0.6rem;">
+      <strong><a href="/projects/#muon-orthogonalization">Muon Orthogonalization and Neural Network Hessian Structure</a></strong><br>
+      <span class="entry-meta">With <a href="https://sites.google.com/site/yangyaoqingcmu/home">Yaoqing Yang</a> · Dartmouth College · September 2026</span>
+    </p>
+
+    <p style="margin-bottom: 0.6rem;">
+      <strong><a href="/projects/#diffusion-sampling">Layer-Adapted Sampling Schedules for Diffusion Models</a></strong><br>
+      <span class="entry-meta">With <a href="https://www.iitr.ac.in/~MA/Ramjiwri">Ram Jiwari</a> · IIT Roorkee · March 2026–Present</span>
+    </p>
+
+    <p style="margin-bottom: 0.6rem;">
+      <strong><a href="/projects/#before-you-tune">Hyperparameter Optimization and Dataset Meta-Features</a></strong><br>
+      <span class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/">Avijit Maji</a> · IIT Bombay · March–August 2026</span>
+    </p>
+
+    <p style="margin-bottom: 0.6rem;">
+      <strong><a href="/projects/#reliability-in-tabular-foundation-models">Reliability of Tabular Foundation Models</a></strong><br>
+      <span class="entry-meta">With <a href="https://scholar.google.com/citations?user=UpHQFasAAAAJ&amp;hl=en">Shaurya Rohatgi</a> · Institute of Foundation Models, MBZUAI · January 2026–Present</span>
+    </p>
+
+    <p class="project-links"><a href="/projects/">Research &amp; Projects →</a></p>
   </div>
 
   <div class="timeline-entry">
     <div class="timeline-date">July 2024–November 2025</div>
-    <h3><a href="https://www.tjkm.com/" target="_blank" rel="noopener">TJKM</a> · Data Scientist/Travel Demand Modeler</h3>
+    <h3><a href="https://www.tjkm.com/" target="_blank" rel="noopener">TJKM</a> · Data Scientist</h3>
     <div class="entry-meta">San Jose, CA</div>
-    <p>Reverse-engineered and extended desktop analysis software spanning GISDK, Python, batch scripts, and DBF-based workflows, tracing failures across application and runtime boundaries. Built Python pipelines for numerical analysis and structured reporting, with validation and cross-file reconciliation replacing error-prone manual workflows.</p>
+    <p>Developed large-scale travel demand prediction models across California, incorporating socioeconomic, geospatial, and transportation network features. Diagnosed regional data imbalance and overlap in learned representations; designed contrastive regularizers to improve predictive accuracy in underrepresented regions and accelerate model development.</p>
     <p class="project-links"><a href="https://www.tjkm.com/services/travel-demand-modeling/" target="_blank" rel="noopener">Travel-demand modeling at TJKM ↗</a></p>
   </div>
 
   <div class="timeline-entry">
     <div class="timeline-date">January 2023–April 2024</div>
-    <h3><a href="https://www.fehrandpeers.com/" target="_blank" rel="noopener">Fehr &amp; Peers</a> · Transportation Engineer/Planner</h3>
+    <h3><a href="https://www.fehrandpeers.com/" target="_blank" rel="noopener">Fehr &amp; Peers</a> · Data Analyst</h3>
     <div class="entry-meta">San Jose, CA</div>
-    <p>Built reproducible Python workflows for cleaning, joining, validating, and analyzing traffic-count, GPS, and travel-demand datasets used in transportation studies. Developed project-specific metrics, visualizations, and quality-control checks, replacing recurring spreadsheet analyses with scripted workflows.</p>
+    <p>Developed time-series forecasting models incorporating exogenous variables to predict traffic demand. Analyzed large-scale location-based mobility data to characterize spatiotemporal travel patterns and their relationship to transportation network performance.</p>
     <p class="project-links"><a href="https://www.fehrandpeers.com/data-science/" target="_blank" rel="noopener">Data science at Fehr &amp; Peers ↗</a></p>
   </div>
 
   <div class="timeline-entry">
     <div class="timeline-date">May 2022–August 2022</div>
-    <h3><a href="https://www.fehrandpeers.com/" target="_blank" rel="noopener">Fehr &amp; Peers</a> · Transportation Planning Intern</h3>
+    <h3><a href="https://www.fehrandpeers.com/" target="_blank" rel="noopener">Fehr &amp; Peers</a> · Intern</h3>
     <div class="entry-meta">Washington, DC</div>
-    <p>Developed Python and COM-based workflows to automate traffic-simulation experiments, including scenario generation, parameter updates, model execution, and output extraction. Supported driver-behavior calibration by comparing simulated traffic patterns with observed data across controlled scenarios.</p>
+    <p>Applied numerical optimization and statistical analysis to calibrate traffic simulation models against empirical observations.</p>
   </div>
 
   <div class="timeline-entry">
     <div class="timeline-date">August 2021–December 2022</div>
     <h3><a href="https://www.gatech.edu/" target="_blank" rel="noopener">Georgia Institute of Technology</a> · M.S. in Computational Science and Engineering</h3>
     <div class="entry-meta">Atlanta, GA</div>
-    <p>Completed coursework and projects across statistical machine learning, natural-language processing, graph learning, federated learning, simulation, algorithms, and high-performance computing.</p>
+    <p>Completed coursework and projects across statistical machine learning, natural language processing, graph learning, federated learning, data structures and algorithms, modeling and simulation, and high-performance computing.</p>
     <p class="project-links"><a href="/projects/#sentence-representations">Sentence representations →</a> · <a href="/projects/#adaptive-gcn">Graph learning →</a> · <a href="/projects/#federated-learning">Federated learning →</a> · <a href="/projects/#social-network-simulation">Simulation →</a></p>
   </div>
 
   <div class="timeline-entry">
-    <div class="timeline-date">2019–2020</div>
+    <div class="timeline-date">May 2017–July 2020</div>
     <h3><a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a> · Undergraduate Researcher</h3>
-    <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Avijit Maji</a></div>
-    <p>Developed a trajectory-processing pipeline and Random Forest models for vehicle speed and lateral-position prediction on highway curves. Analyzed how roadway geometry, trajectory history, and interaction context affected predictions at different locations along the curve. This work culminated in the undergraduate thesis, <em>Machine Learning for Vehicle Speed and Lateral-Position Prediction on Rural Highway Curves</em>.</p>
-    <p class="project-links"><a href="/projects/#vehicle-behavior">Vehicle-behavior project →</a></p>
-  </div>
-
-  <div class="timeline-entry">
-    <div class="timeline-date">2017–2018</div>
-    <h3><a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a> · Undergraduate Researcher</h3>
-    <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Avijit Maji</a> and <a href="https://oldwww.iiests.ac.in/index.php/anuj-kishor-budhkar-about" target="_blank" rel="noopener">Anuj Budhkar</a></div>
-    <p>Designed and calibrated microsimulation and driving-simulator experiments to study merging and post-crash behavior in mixed traffic. Analyzed shockwaves, headways, and platoon dispersion to characterize traffic response across controlled scenarios.</p>
-    <p class="project-links"><a href="/projects/#traffic-simulation">Simulation studies →</a></p>
+    <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Avijit Maji</a> and Nagendra Velaga</div>
+    <p>Developed machine learning models for vehicle trajectory prediction conditional on roadway geometry and neighboring-vehicle interactions. Developed and calibrated simulation environments to investigate vehicle dynamics, the influence of driving behavior and local interactions on traffic flow, merging patterns, and shockwave propagation.</p>
+    <p>Undergraduate thesis: <em>Machine Learning for Vehicle Trajectory Prediction on Highway Curves.</em></p>
+    <p class="project-links"><a href="/projects/#vehicle-behavior">Trajectory prediction →</a> · <a href="/projects/#traffic-simulation">Simulation studies →</a></p>
   </div>
 
   <div class="timeline-entry">
     <div class="timeline-date">August 2016–August 2020</div>
     <h3><a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">Indian Institute of Technology Bombay</a> · B.Tech. in Civil Engineering</h3>
     <div class="entry-meta">Mumbai, India</div>
-    <p>Completed undergraduate training in civil engineering while pursuing computational research in transportation from the second year onward.</p>
+    <p>Completed undergraduate studies at IIT Bombay while pursuing machine learning research from the second year onward.</p>
   </div>
 
 </div>
