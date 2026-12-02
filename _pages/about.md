@@ -14,11 +14,7 @@ I've been fortunate to work with several amazing collaborators, including [Yaoqi
 
 I joined IIT Bombay to pursue a B.Tech. in Civil Engineering, but research changed the direction of my interests early on. From my second year, I worked on computational problems in transportation, including modeling traffic, vehicle interactions, and driver behavior, and became increasingly curious about the machine learning methods behind those applications. My undergraduate research with Avijit Maji culminated in a [thesis](/projects/#vehicle-behavior) on ML for vehicle trajectory prediction.
 
-I later joined Georgia Tech for an M.S. in Computational Science and Engineering to gain a broader foundation in ML. I used the program to learn and work across several areas, including non-Euclidean representation learning, graph neural networks, federated learning, and computational simulation.
-
-After graduating from Georgia Tech, I spent nearly three years in industry at [Fehr & Peers](https://www.fehrandpeers.com/) and [TJKM](https://www.tjkm.com/services/travel-demand-modeling/), developing forecasting and large-scale prediction models using transportation, socioeconomic, and geospatial data. I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on how learning algorithms work, how models acquire representations, and what gives rise to their failures.
-
-<p class="closing-line">I am most excited about learning systems that do more than predict: systems that can help us uncover patterns and better understand what gives rise to them.</p>
+I later joined Georgia Tech for an M.S. in Computational Science and Engineering to gain a broader foundation in ML. I used the program to learn and work across several areas, including non-Euclidean representation learning, graph neural networks, federated learning, and computational simulation. After graduating from Georgia Tech, I spent nearly three years in industry at [Fehr & Peers](https://www.fehrandpeers.com/) and [TJKM](https://www.tjkm.com/services/travel-demand-modeling/), developing forecasting and large-scale prediction models using transportation, socioeconomic, and geospatial data. I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on how learning algorithms work, how models acquire representations, and what gives rise to their failures.
 
 ## Publications & Working Papers
 
