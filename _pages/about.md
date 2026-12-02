@@ -8,7 +8,7 @@ redirect_from:
 
 <h2 class="intro-greeting">Hi!</h2>
 
-I am a machine learning researcher interested in the foundations of machine learning and optimization, with a particular focus on optimization dynamics, representation learning, and the reliability of learning systems. My research spans both predictive and generative modeling, including recent work on the learning dynamics of Transformers and sampling methods for diffusion models.
+I am a machine learning researcher interested in the foundations of machine learning (ML) and optimization, broadly motivated by a desire to understand how machine learning models learn, generalize, and fail. My research spans both predictive and generative modeling, including recent work on the learning dynamics of Transformers and sampling methods for diffusion models. 
 
 I've been fortunate to work with several amazing collaborators, including [Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/), [Shenyang Deng](https://dsyforever.github.io/), and [Ruochen Jin](https://sites.google.com/site/yangyaoqingcmu/group) at Dartmouth College; [Shaurya Rohatgi](https://scholar.google.com/citations?user=UpHQFasAAAAJ&hl=en) at the Institute of Foundation Models, MBZUAI; [Ram Jiwari](https://www.iitr.ac.in/~MA/Ramjiwri) at IIT Roorkee; [Chenyu You](https://chenyuyou.me/) and [Yifan Wang](https://yfwang.me/) at Stony Brook University; and [Avijit Maji](https://www.civil.iitb.ac.in/~avimaji/) and [Anuj Budhkar](https://oldwww.iiests.ac.in/index.php/anuj-kishor-budhkar-about) during my time at IIT Bombay.
 
@@ -96,23 +96,27 @@ For more details, please see the [Projects](/projects/) page.
 
 ## Academic Achievements
 
-<div class="education-details" style="padding: 0.55rem 0;">
-  <div class="education-heading">
-    <h3>GRE General Test (2026)</h3>
-    <span class="education-year" style="font-weight: 600;">334/340</span>
+<div class="education-list">
+  <div class="education-details" style="padding: 0.55rem 0;">
+    <div class="education-heading">
+      <h3>GRE General Test (2026)</h3>
+      <span class="education-year" style="font-size: 1.1em; font-weight: 700;">334/340</span>
+    </div>
+    <p>Quantitative: 168/170 &middot; Verbal: 166/170</p>
   </div>
-  <p>Quantitative: 168/170 &middot; Verbal: 166/170</p>
-  <div class="education-heading" style="margin-top: 0.5rem;">
-    <h3>GRE General Test (2020)</h3>
-    <span class="education-year" style="font-weight: 600;">331/340</span>
+
+  <div class="education-details" style="padding: 0.55rem 0;">
+    <div class="education-heading">
+      <h3>GRE General Test (2020)</h3>
+      <span class="education-year" style="font-size: 1.1em; font-weight: 700;">331/340</span>
+    </div>
+    <p>Quantitative: 170/170 &middot; Verbal: 161/170</p>
   </div>
-  <p>Quantitative: 170/170 &middot; Verbal: 161/170</p>
-</div>
 
   <div class="education-details" style="padding: 0.55rem 0;">
     <div class="education-heading">
       <h3>JEE Advanced (2016)</h3>
-      <span class="education-year" style="font-weight: 600;">Top 1.4%</span>
+      <span class="education-year" style="font-size: 1.1em; font-weight: 700;">Top 1.4%</span>
     </div>
     <p>Entrance examination for the Indian Institutes of Technology (IITs); approximately 150,000 shortlisted candidates.</p>
   </div>
@@ -120,7 +124,7 @@ For more details, please see the [Projects](/projects/) page.
   <div class="education-details" style="padding: 0.55rem 0;">
     <div class="education-heading">
       <h3>JEE Main (2016)</h3>
-      <span class="education-year" style="font-weight: 600;">Top 0.5%</span>
+      <span class="education-year" style="font-size: 1.1em; font-weight: 700;">Top 0.5%</span>
     </div>
     <p>National engineering entrance examination; approximately 1.13 million candidates.</p>
   </div>
@@ -128,7 +132,7 @@ For more details, please see the [Projects](/projects/) page.
   <div class="education-details" style="padding: 0.55rem 0;">
     <div class="education-heading">
       <h3>CBSE Class XII – Science (2015)</h3>
-      <span class="education-year" style="font-weight: 600;">Top ~4%</span>
+      <span class="education-year" style="font-size: 1.1em; font-weight: 700;">Top ~4%</span>
     </div>
     <p>District Topper &middot; State Rank 3 (Rajasthan); approximately 960,000 candidates nationwide.</p>
   </div>
