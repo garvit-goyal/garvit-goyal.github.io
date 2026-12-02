@@ -7,7 +7,7 @@ description: &description "Machine learning researcher working on reliable ML, m
 url: "https://garvit-goyal.github.io"
 baseurl: ""
 repository: "garvit-goyal/garvit-goyal.github.io"
-remote_theme: "academicpages/academicpages.github.io@master"
+remote_theme: "academicpages/academicpages.github.io@v0.9"
 
 og_image: "social-preview.png"
 og_description: "Machine learning researcher working on reliable ML, mechanistic interpretability, and optimization."
