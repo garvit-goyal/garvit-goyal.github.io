@@ -86,7 +86,7 @@ author_profile: true
 </div>
 
 <div class="project-entry" id="traffic-simulation">
-  <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Dr. Avijit Maji</a> and <a href="https://oldwww.iiests.ac.in/index.php/anuj-kishor-budhkar-about" target="_blank" rel="noopener">Dr. Anuj Budhkar</a> · <a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a> · 2017–2018</div>
+  <div class="entry-meta">With <a href="https://www.civil.iitb.ac.in/~avimaji/" target="_blank" rel="noopener">Dr. Avijit Maji</a> and <a href="https://scholar.google.com/citations?user=lGeaDAUAAAAJ&hl=en" target="_blank" rel="noopener">Dr. Nagendra Velaga</a> · <a href="https://www.iitb.ac.in/" target="_blank" rel="noopener">IIT Bombay</a> · 2017–2018</div>
   <h3>Microsimulation and Driving-Simulator Studies of Mixed-Traffic Behavior</h3>
   <p>Developed and calibrated simulation environments to investigate vehicle dynamics, the influence of driving behavior and local interactions on traffic flow, merging patterns, and shockwave propagation.</p>
 </div>
