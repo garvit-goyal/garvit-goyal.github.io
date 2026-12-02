@@ -118,7 +118,7 @@ For more details, please see the [Projects](/projects/) page.
       <h3>JEE Advanced (2016)</h3>
       <span class="education-year" style="font-size: 1.1em; font-weight: 700;">Top 1.4%</span>
     </div>
-    <p style="max-width: calc(100% - 150px);">Entrance examination for the Indian Institutes of Technology (IITs); approximately 150,000 shortlisted candidates.</p>
+    <p style="max-width: calc(100% - 150px);">Entrance examination for the Indian Institutes of Technology (IITs); ~150,000 shortlisted candidates.</p>
   </div>
 
   <div class="education-details" style="padding: 0.55rem 0;">
@@ -126,7 +126,7 @@ For more details, please see the [Projects](/projects/) page.
       <h3>JEE Main (2016)</h3>
       <span class="education-year" style="font-size: 1.1em; font-weight: 700;">Top 0.5%</span>
     </div>
-    <p style="max-width: calc(100% - 150px);">National engineering entrance examination; approximately 1.13 million candidates.</p>
+    <p style="max-width: calc(100% - 150px);">National engineering entrance examination; ~1.13 million candidates.</p>
   </div>
 
   <div class="education-details" style="padding: 0.55rem 0;">
@@ -134,7 +134,7 @@ For more details, please see the [Projects](/projects/) page.
       <h3>CBSE Class XII – Science</h3>
       <span class="education-year" style="font-size: 1.1em; font-weight: 700;">Top ~4%</span>
     </div>
-    <p style="max-width: calc(100% - 150px);">District Topper &middot; State Rank 3 (Rajasthan); approximately 960,000 candidates nationwide.</p>
+    <p style="max-width: calc(100% - 150px);">District Topper &middot; State Rank 3 (Rajasthan); ~960,000 candidates nationwide.</p>
   </div>
 </div>
 
