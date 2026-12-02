@@ -8,16 +8,35 @@ redirect_from:
 
 <h2 class="intro-greeting">Hi!</h2>
 
-I am a Machine Learning researcher interested in reliable ML, mechanistic interpretability, and optimization. I’ve been fortunate to work with several amazing collaborators, including [Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/), [Shenyang Deng](https://dsyforever.github.io/), and [Ruochen Jin](https://sites.google.com/site/yangyaoqingcmu/group) at Dartmouth College; [Chenyu You](https://chenyuyou.me/) and [Yifan Wang](https://yfwang.me/) at Stony Brook University; and, earlier, [Avijit Maji](https://www.civil.iitb.ac.in/~avimaji/) and [Anuj Budhkar](https://oldwww.iiests.ac.in/index.php/anuj-kishor-budhkar-about) at IIT Bombay.
+I am a machine learning researcher interested in the foundations of machine learning and optimization, with a particular focus on optimization dynamics, representation learning, and the reliability of learning systems. My research spans both predictive and generative modeling, including recent work on the learning dynamics of Transformers and sampling methods for diffusion models.
 
+I've been fortunate to work with several amazing collaborators, including [Yaoqing Yang](https://sites.google.com/site/yangyaoqingcmu/), [Shenyang Deng](https://dsyforever.github.io/), and [Ruochen Jin](https://sites.google.com/site/yangyaoqingcmu/group) at Dartmouth College; [Shaurya Rohatgi](https://scholar.google.com/citations?user=UpHQFasAAAAJ&hl=en) at the Institute of Foundation Models, MBZUAI; [Ram Jiwari](https://www.iitr.ac.in/~MA/Ramjiwri) at IIT Roorkee; [Chenyu You](https://chenyuyou.me/) and [Yifan Wang](https://yfwang.me/) at Stony Brook University; and [Avijit Maji](https://www.civil.iitb.ac.in/~avimaji/) and [Anuj Budhkar](https://oldwww.iiests.ac.in/index.php/anuj-kishor-budhkar-about) during my time at IIT Bombay.
 
-I joined IIT Bombay to pursue a B.Tech. in Civil Engineering, but research changed the direction of my interests early on. From my second year, I worked on computational problems in transportation, including modeling traffic, vehicle interactions, and driver behavior, and became increasingly curious about the machine learning methods behind those applications. My undergraduate research work with Avijit Maji culminated in a [thesis](/projects/#vehicle-behavior) on ML for vehicle speed and trajectory prediction.
+I joined IIT Bombay to pursue a B.Tech. in Civil Engineering, but research changed the direction of my interests early on. From my second year, I worked on computational problems in transportation, including modeling traffic, vehicle interactions, and driver behavior, and became increasingly curious about the machine learning methods behind those applications. My undergraduate research with Avijit Maji culminated in a [thesis](/projects/#vehicle-behavior) on ML for vehicle trajectory prediction.
 
 I later joined Georgia Tech for an M.S. in Computational Science and Engineering to gain a broader foundation in ML. I used the program to learn and work across several areas, including non-Euclidean representation learning, graph neural networks, federated learning, and computational simulation.
 
-I then spent several years applying computational methods in transportation planning through travel-demand forecasting and model development at [Fehr & Peers](https://www.fehrandpeers.com/) and [TJKM](https://www.tjkm.com/services/travel-demand-modeling/). I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on structure: how it appears in data, how models encode it, and how it can help us understand failures and make better decisions.
+After graduating from Georgia Tech, I spent nearly three years in industry at [Fehr & Peers](https://www.fehrandpeers.com/) and [TJKM](https://www.tjkm.com/services/travel-demand-modeling/), developing forecasting and large-scale prediction models using transportation, socioeconomic, and geospatial data. I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on how learning algorithms work, how models acquire representations, and what gives rise to their failures.
 
 <p class="closing-line">I am most excited about learning systems that do more than predict: systems that can help us uncover patterns and better understand what gives rise to them.</p>
+
+## Publications & Working Papers
+
+**How Does Orthogonalization Adapt to the Neural Network Hessian Structure? A Gradient Self Outer-Product Analysis at Initialization**  
+Shenyang Deng, **Garvit Goyal**, Tianyu Pang, Shuhua Yu, and Yaoqing Yang.  
+*Under review at ICLR 2027.* | [Preprint](https://arxiv.org/abs/2610.28975)
+
+**Before You Tune: Dataset Meta-Features as Indicators of Hyperparameter Optimization Outcomes**  
+**Garvit Goyal** and Avijit Maji.  
+*Under review at Transactions on Machine Learning Research (TMLR).*
+
+**Data Complexity and Selective Reliability in Tabular Foundation Models**  
+**Garvit Goyal**.  
+*Proceedings in Mathematics & Statistics, Springer, In Press, 2026.*
+
+**On the Emergence of Multi-Hop In-Context Learning in Transformers**  
+**Garvit Goyal**, Ruochen Jin, and Yaoqing Yang.  
+*In preparation.*
 
 ## Education
 
@@ -51,19 +70,69 @@ I then spent several years applying computational methods in transportation plan
 
 ## Research
 
-My research interests lie in reliable and trustworthy machine learning, meta-learning and AutoML, and graph and geometric representation learning.
+My recent research has focused on the following problems:
 
-### Current Projects
+- **Muon orthogonalization and neural network Hessian structure:** Understanding how gradient orthogonalization interacts with neural network curvature and how this relationship scales with model size.
 
-- **Tabular foundation model reliability:** Studying how high-confidence errors develop across model layers and whether internal representations contain useful information about unreliable predictions.
+- **Multi-hop in-context learning:** Studying the training dynamics underlying the emergence of compositional reasoning in Transformers.
 
-- **Data complexity and hyperparameter optimization:** Studying how properties of a dataset can inform decisions made before hyperparameter tuning.
+- **[Reliability of tabular foundation models](/projects/#reliability-in-tabular-foundation-models):** Understanding how high-confidence errors emerge in internal representations and how dataset complexity relates to selective reliability.
+
+- **Layer-adapted sampling schedules for diffusion models:** Drawing on singular perturbation theory and numerical analysis to design sampling schedules that account for rapidly varying dynamics at low noise levels.
+
+- **[Hyperparameter optimization and dataset meta-features](/projects/#before-you-tune):** Understanding how dataset properties can inform hyperparameter tuning decisions before optimization begins.
 
 ### Earlier Work
 
-In the past, I have explored non-Euclidean sentence representations, graph neural networks for imbalanced classification, personalized federated learning, agent-based simulation, long-horizon traffic-flow prediction, visual positioning, and vehicle-behavior modeling.
+In the past, I have explored non-Euclidean sentence representations, graph neural networks for imbalanced classification and personalized federated learning.
 
 For more details, please see the [Projects](/projects/) page.
+
+## Teaching & Mentoring
+
+- **Alumni Mentor, IIT Bombay (2025–Present):** Mentor students through the Alumni Student Mentorship Program (ASMP) and informal interactions on machine learning research, graduate admissions, and interdisciplinary career pathways.
+
+- **Invited Speaker, IIT Bombay (April 2023):** Delivered a seminar on graduate admissions and GRE preparation to over 200 students through the Student Alumni Relations Cell (SARC). [YouTube Recording](https://www.youtube.com/watch?v=w0clBcotc7c)
+
+## Academic Achievements
+
+<div class="education-details" style="padding: 0.55rem 0;">
+  <div class="education-heading">
+    <h3>GRE General Test (2026)</h3>
+    <span class="education-year" style="font-weight: 600;">334/340</span>
+  </div>
+  <p>Quantitative: 168/170 &middot; Verbal: 166/170</p>
+  <div class="education-heading" style="margin-top: 0.5rem;">
+    <h3>GRE General Test (2020)</h3>
+    <span class="education-year" style="font-weight: 600;">331/340</span>
+  </div>
+  <p>Quantitative: 170/170 &middot; Verbal: 161/170</p>
+</div>
+
+  <div class="education-details" style="padding: 0.55rem 0;">
+    <div class="education-heading">
+      <h3>JEE Advanced (2016)</h3>
+      <span class="education-year" style="font-weight: 600;">Top 1.4%</span>
+    </div>
+    <p>Entrance examination for the Indian Institutes of Technology (IITs); approximately 150,000 shortlisted candidates.</p>
+  </div>
+
+  <div class="education-details" style="padding: 0.55rem 0;">
+    <div class="education-heading">
+      <h3>JEE Main (2016)</h3>
+      <span class="education-year" style="font-weight: 600;">Top 0.5%</span>
+    </div>
+    <p>National engineering entrance examination; approximately 1.13 million candidates.</p>
+  </div>
+
+  <div class="education-details" style="padding: 0.55rem 0;">
+    <div class="education-heading">
+      <h3>CBSE Class XII – Science (2015)</h3>
+      <span class="education-year" style="font-weight: 600;">Top ~4%</span>
+    </div>
+    <p>District Topper &middot; State Rank 3 (Rajasthan); approximately 960,000 candidates nationwide.</p>
+  </div>
+</div>
 
 I am always happy to chat about experiences in industry and academia, research ideas and potential collaborations, or anything else. Feel free to [reach out](mailto:{{ site.author.email }}).
 
