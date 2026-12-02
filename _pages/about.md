@@ -14,7 +14,7 @@ I've been fortunate to work with several amazing collaborators, including [Yaoqi
 
 I joined IIT Bombay to pursue a B.Tech. in Civil Engineering, but research changed the direction of my interests early on. From my second year, I worked on computational problems in transportation, including modeling traffic, vehicle interactions, and driver behavior, and became increasingly curious about the machine learning methods behind those applications. My undergraduate research with Avijit Maji culminated in a [thesis](/projects/#vehicle-behavior) on ML for vehicle trajectory prediction.
 
-I later joined Georgia Tech for an M.S. in Computational Science and Engineering to gain a broader foundation in ML. I used the program to learn and work across several areas, including non-Euclidean representation learning, graph neural networks, federated learning, and computational simulation. After graduating from Georgia Tech, I spent nearly three years in industry at [Fehr & Peers](https://www.fehrandpeers.com/) and [TJKM](https://www.tjkm.com/services/travel-demand-modeling/), developing forecasting and large-scale prediction models using transportation, socioeconomic, and geospatial data. I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on how learning algorithms work, how models acquire representations, and what gives rise to their failures.
+I later joined Georgia Tech for an M.S. in Computational Science and Engineering to gain a broader foundation in ML. I used the program to learn and work across several areas, including non-Euclidean representation learning, graph neural networks, federated learning, and computational simulation. I then spent nearly three years in industry developing time-series forecasting and large-scale prediction models using transportation, socioeconomic, and geospatial data. I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on how learning algorithms work, how models acquire representations, and what gives rise to their failures.
 
 ## Publications & Working Papers
 
@@ -66,23 +66,26 @@ Shenyang Deng, **Garvit Goyal**, Tianyu Pang, Shuhua Yu, and Yaoqing Yang.
 
 ## Research
 
+## Research
+
 My recent research has focused on the following problems:
 
-- **Muon orthogonalization and neural network Hessian structure:** Understanding how gradient orthogonalization interacts with neural network curvature and how this relationship scales with model size.
-
-- **Multi-hop in-context learning:** Studying the training dynamics underlying the emergence of compositional reasoning in Transformers.
+- **[Muon orthogonalization and neural network Hessian structure](/projects/#muon-orthogonalization):** Understanding how gradient orthogonalization interacts with neural network curvature and how this relationship scales with model size.
 
 - **[Reliability of tabular foundation models](/projects/#reliability-in-tabular-foundation-models):** Understanding how high-confidence errors emerge in internal representations and how dataset complexity relates to selective reliability.
 
-- **Layer-adapted sampling schedules for diffusion models:** Drawing on singular perturbation theory and numerical analysis to design sampling schedules that account for rapidly varying dynamics at low noise levels.
-
 - **[Hyperparameter optimization and dataset meta-features](/projects/#before-you-tune):** Understanding how dataset properties can inform hyperparameter tuning decisions before optimization begins.
+
+- **[Multi-hop in-context learning](/projects/#multi-hop-icl):** Studying the training dynamics underlying the emergence of compositional reasoning in Transformers.
+
+- **[Layer-adapted sampling schedules for diffusion models](/projects/#diffusion-sampling):** Drawing on singular perturbation theory and layer-adapted mesh constructions to design sampling schedules that account for rapidly varying dynamics at low noise levels.
 
 ### Earlier Work
 
-In the past, I have explored non-Euclidean sentence representations, graph neural networks for imbalanced classification and personalized federated learning.
+In the past, I have explored [non-Euclidean sentence representations](/projects/#sentence-representations), [graph neural networks for imbalanced classification](/projects/#adaptive-gcn), [personalized federated learning](/projects/#federated-learning), [agent-based simulation](/projects/#social-network-simulation), [long-horizon traffic-flow prediction](/projects/#traffic-flow-prediction), [visual positioning](/projects/#visual-positioning), and [vehicle trajectory prediction](/projects/#vehicle-behavior).
 
-For more details, please see the [Projects](/projects/) page.
+For more details, please see the [Research & Projects](/projects/) page.
+
 
 ## Teaching & Mentoring
 
