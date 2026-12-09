@@ -87,7 +87,7 @@ For more details, please see the [Research & Projects](/projects/) page.
 
 ## Teaching & Mentoring
 
-- **Alumni Mentor, IIT Bombay (2025–Present):** Mentor students through the Alumni Student Mentorship Program (ASMP) and informal interactions on machine learning research, graduate admissions, and interdisciplinary career pathways.
+- **Alumni Mentor, IIT Bombay (2025–Present):** Mentor students through the Alumni Student Mentorship Program (ASMP) and informal interactions on interdisciplinary career pathways, machine learning research, and graduate admissions, including successful applicants to the University of Wisconsin-Madison and the University of Toronto.
 
 - **Invited Speaker, IIT Bombay (April 2023):** Delivered a seminar on graduate admissions and GRE preparation to over 200 students through the Student Alumni Relations Cell (SARC). [YouTube Recording](https://www.youtube.com/watch?v=w0clBcotc7c)
 
