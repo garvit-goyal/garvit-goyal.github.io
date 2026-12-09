@@ -66,8 +66,6 @@ Shenyang Deng, **Garvit Goyal**, Tianyu Pang, Shuhua Yu, and Yaoqing Yang.
 
 ## Research
 
-## Research
-
 My recent research has focused on the following problems:
 
 - **[Muon orthogonalization and neural network Hessian structure](/projects/#muon-orthogonalization):** Understanding how gradient orthogonalization interacts with neural network curvature and how this relationship scales with model size.
