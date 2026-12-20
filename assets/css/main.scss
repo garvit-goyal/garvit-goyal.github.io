@@ -1214,3 +1214,18 @@ html[data-theme="light"] .site-theme-toggle:focus-visible {
     border-color: #cccccc;
   }
 }
+
+/* Accommodate Life & Travels as the fifth navigation link. */
+.site-nav {
+  grid-template-columns: repeat(4, 5.35rem) 7rem 2.25rem;
+}
+@media screen and (max-width: 720px) {
+  .site-nav {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.65fr) 2.15rem;
+  }
+  .site-nav__link,
+  .site-nav__link:visited {
+    text-align: center;
+  }
+}
+
