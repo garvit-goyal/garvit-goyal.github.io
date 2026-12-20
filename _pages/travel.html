@@ -1,0 +1,29 @@
+---
+title: "Life & Travels"
+permalink: /travel/
+author_profile: true
+---
+<link rel="stylesheet" href="{{ '/assets/css/travel.css' | relative_url }}">
+<section class="travel-page" data-base="{{ site.baseurl }}">
+  <p class="travel-intro">I enjoy traveling, especially hiking and road trips. Here are some photographs from my travels.</p>
+  <div class="travel-grid" aria-label="Travel destinations"></div>
+  <p class="travel-rights">Photographs © Garvit Goyal. Please do not reproduce, redistribute, or use for AI training without permission.</p>
+  <noscript>Enable JavaScript to explore the photo collections.</noscript>
+  <dialog class="travel-dialog" aria-label="Travel photograph viewer">
+    <div class="travel-viewer">
+      <header class="travel-viewer-bar">
+        <div class="travel-viewer-heading"></div>
+        <div class="travel-viewer-actions">
+          <button type="button" class="travel-zoom" aria-label="Zoom in" aria-pressed="false" title="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></svg></button>
+          <button type="button" class="travel-close" aria-label="Close viewer" title="Close (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        </div>
+      </header>
+      <div class="travel-stage"><div class="travel-photo-wrap"><img class="travel-photo" alt="" draggable="false"></div></div>
+      <button type="button" class="travel-prev" aria-label="Previous photograph" title="Previous (←)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button type="button" class="travel-next" aria-label="Next photograph" title="Next (→)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <footer class="travel-viewer-footer"><span class="travel-position" aria-live="polite"></span><span class="travel-status" role="status"></span></footer>
+    </div>
+  </dialog>
+</section>
+<script type="application/json" id="travel-data">{{ site.data.travel | jsonify }}</script>
+<script src="{{ '/assets/js/travel.js' | relative_url }}" defer></script>
