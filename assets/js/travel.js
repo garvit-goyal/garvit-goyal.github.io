@@ -76,30 +76,67 @@
     for (const j of [i-1,i+1]) {
       const p = album.photos[j]; if (!p) continue;
       const src = url(p.preview);
-      if (!preload.has(src)) {const img = new Image(); img.src = src; preload.set(src,img);}
+      if (!preload.has(src)) {
+        const img = new Image(); img.src = src; preload.set(src,img);
+        img.decode().catch(() => {});
+      }
     }
     while (preload.size > 8) preload.delete(preload.keys().next().value);
   }
-  function show(i) {
+
+  // Decode the actual preview before revealing it. Start the full-size
+  // download in parallel with the animation, but upgrade only after it ends.
+  async function show(i) {
     const ticket = ++generation;
+    const current = () => ticket === generation && dialog.open;
     index = i; resetZoom(); ready = false; zoom.disabled = true;
     const p = album.photos[i];
     title.textContent = album.title;
     photo.alt = album.title + ', photograph ' + (i+1);
-    photo.src = url(p.preview);
     count.textContent = (i+1) + ' / ' + album.photos.length;
     prev.disabled = i === 0; next.disabled = i === album.photos.length-1;
+    status.textContent = 'Loading preview…';
+
+    photo.src = url(p.preview);
+    let previewOK = true;
+    try { await photo.decode(); }
+    catch (_) { previewOK = false; }
+    if (!current()) return;
+
     status.textContent = 'Loading full-size photo…';
     const full = new Image();
     full.src = url(p.full);
-    full.decode().then(() => {
-      if (ticket !== generation || !dialog.open) return;
-      photo.src = full.src; ready = true; zoom.disabled = false; status.textContent = 'Full-size photo';
-    }).catch(() => {
-      if (ticket !== generation || !dialog.open) return;
-      status.textContent = 'Small copy shown — full-size file not found';
-    });
+    const fullReady = full.decode().then(() => true, () => false);
     previewAdjacent(i);
+
+    async function upgrade() {
+      const ok = await fullReady;
+      if (!current()) return;
+      if (!ok) {
+        status.textContent = previewOK
+          ? 'Small copy shown — full-size file not found'
+          : 'Photograph could not be loaded';
+        return;
+      }
+      photo.src = full.src;
+      try { await photo.decode(); }
+      catch (_) {
+        if (!current()) return;
+        if (previewOK) photo.src = url(p.preview);
+        status.textContent = previewOK ? 'Small copy shown — full-size file not found' : 'Photograph could not be loaded';
+        return;
+      }
+      if (!current()) return;
+      ready = true; zoom.disabled = false; status.textContent = 'Full-size photo';
+    }
+
+    // A missing preview should not prevent viewing the original.
+    if (!previewOK) {
+      photo.removeAttribute('src');
+      await upgrade();
+      return;
+    }
+    return upgrade;
   }
   // Fixed diagonal cover, with the timings of Codrops' Rotated Unreveal.
   // https://tympanus.net/Development/UnrevealEffects/
@@ -152,14 +189,19 @@
     album = a; trigger = card; moving = true;
     oldOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    let cover;
+    let cover, upgrade;
     try {
       dialog.showModal();
-      show(0);
-      if (motionOK()) {
+      const animated = motionOK();
+      if (animated) {
         cover = diagonalCover();
         Object.assign(cover.panel.style,coverFrame(-100));
         Object.assign(viewer.style,diagonalFrame(viewer,0));
+      } else {
+        dialog.classList.add('is-open');
+      }
+      upgrade = await show(0);
+      if (animated) {
         await Promise.all([
           tween(cover.panel,p=>coverFrame(-100+100*p),1100,cubicOut),
           tween(viewer,p=>diagonalFrame(viewer,p),1100,expoOut,300)
@@ -173,6 +215,7 @@
       if (!dialog.open) document.body.style.overflow = oldOverflow;
     }
     if (dialog.open) close.focus({preventScroll:true});
+    if (upgrade) void upgrade();
   }
 
   async function dismiss() {
@@ -209,7 +252,7 @@
     const i = index + delta;
     if (i < 0 || i >= album.photos.length) return;
     moving = true;
-    let previous;
+    let previous, upgrade;
     try {
       if (motionOK()) {
         resetZoom();
@@ -220,7 +263,7 @@
         wrap.classList.add('travel-photo-reveal');
         Object.assign(wrap.style,diagonalFrame(wrap,delta>0?0:1,delta<0));
       }
-      show(i);
+      upgrade = await show(i);
       if (previous) {
         await tween(wrap,p=>diagonalFrame(wrap,delta>0?p:1-p,delta<0),1100,expoOut);
       }
@@ -230,6 +273,7 @@
       if (previous) previous.remove();
       moving = false;
     }
+    if (upgrade) void upgrade();
   }
   close.addEventListener('click',dismiss); prev.addEventListener('click',()=>change(-1)); next.addEventListener('click',()=>change(1)); zoom.addEventListener('click',toggleZoom);
   dialog.addEventListener('cancel', e => {e.preventDefault();dismiss();});
