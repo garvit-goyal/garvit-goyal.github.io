@@ -25,5 +25,34 @@ author_profile: true
     </div>
   </dialog>
 </section>
-<script type="application/json" id="travel-data">{{ site.data.travel | jsonify }}</script>
+<script type="application/json" id="travel-data">
+[
+  {% assign existing_files = site.static_files | map: "path" %}
+  {% assign album_separator = "" %}
+
+  {% for album in site.data.travel %}
+    {% assign valid_photos = "" | split: "," %}
+
+    {% for photo in album.photos %}
+      {% assign full_path = photo.full | prepend: "/" %}
+      {% assign preview_path = photo.preview | prepend: "/" %}
+
+      {% if existing_files contains full_path and existing_files contains preview_path %}
+        {% assign valid_photos = valid_photos | push: photo %}
+      {% endif %}
+    {% endfor %}
+
+    {% if valid_photos.size > 0 %}
+      {{ album_separator }}
+      {
+        "id": {{ album.id | jsonify }},
+        "title": {{ album.title | jsonify }},
+        "region": {{ album.region | jsonify }},
+        "photos": {{ valid_photos | jsonify }}
+      }
+      {% assign album_separator = "," %}
+    {% endif %}
+  {% endfor %}
+]
+</script>
 <script src="{{ '/assets/js/travel.js' | relative_url }}" defer></script>
