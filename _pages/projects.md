@@ -11,7 +11,7 @@ author_profile: true
   <h3>Muon Orthogonalization and Neural Network Hessian Structure</h3>
   <p>How does the orthogonalization step in Muon relate to the curvature of neural networks? Our work studies this relationship through the gradient self-outer-product (GSOP) at initialization.</p>
   <p>We examined the relationship between Muon's implicit preconditioner and neural network Hessians, empirically verifying the predicted asymptotic scaling laws for GSOP diagonal dominance. The analysis was also extended to open-source LLM architectures, demonstrating that diagonal dominance strengthens with model width across all attention projections at initialization.</p>
-  <p class="project-links">Under review at ICLR 2027 · <a href="https://arxiv.org/abs/2610.28975" target="_blank" rel="noopener">Preprint</a></p>
+  <p class="project-links">Under review · <a href="https://arxiv.org/abs/2610.28975" target="_blank" rel="noopener">Preprint</a></p>
 </div>
 
 <div class="project-entry" id="reliability-in-tabular-foundation-models">
