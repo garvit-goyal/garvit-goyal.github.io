@@ -16,6 +16,8 @@ I joined IIT Bombay to pursue a B.Tech. in Civil Engineering, but research chang
 
 I later joined Georgia Tech for an M.S. in Computational Science and Engineering to gain a broader foundation in ML. I used the program to learn and work across several areas, including non-Euclidean representation learning, graph neural networks, federated learning, and computational simulation. I then spent nearly three years in industry developing time-series forecasting and large-scale prediction models using transportation, socioeconomic, and geospatial data. I did not leave transportation behind so much as follow the broader questions it introduced me to. Those questions now center on how learning algorithms work, how models acquire representations, and what gives rise to their failures.
 
+Apart from research, I also enjoy traveling, especially hiking and road trips. You can find a collection of photographs from my travels [here](/travel/).
+
 ## Publications & Working Papers
 
 **How Does Orthogonalization Adapt to the Neural Network Hessian Structure? A Gradient Self Outer-Product Analysis at Initialization**  

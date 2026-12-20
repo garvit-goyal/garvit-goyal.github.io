@@ -1,0 +1,472 @@
+- id: mount-rainier
+  title: Mount Rainier National Park
+  region: Washington
+  photos:
+  - full: images/travel/mount-rainier/107.jpg
+    preview: images/travel/mount-rainier/107-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/mount-rainier/105.jpg
+    preview: images/travel/mount-rainier/105-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/101.jpg
+    preview: images/travel/mount-rainier/101-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/102.jpg
+    preview: images/travel/mount-rainier/102-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/103.jpg
+    preview: images/travel/mount-rainier/103-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/mount-rainier/104.jpg
+    preview: images/travel/mount-rainier/104-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/mount-rainier/106.jpg
+    preview: images/travel/mount-rainier/106-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/108.jpg
+    preview: images/travel/mount-rainier/108-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/mount-rainier/109.jpg
+    preview: images/travel/mount-rainier/109-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/110.jpg
+    preview: images/travel/mount-rainier/110-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/mount-rainier/111.jpg
+    preview: images/travel/mount-rainier/111-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/112.webp
+    preview: images/travel/mount-rainier/112-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/mount-rainier/113.jpg
+    preview: images/travel/mount-rainier/113-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/mount-rainier/114.webp
+    preview: images/travel/mount-rainier/114-preview.webp
+    width: 4284
+    height: 5712
+  - full: images/travel/mount-rainier/115.jpg
+    preview: images/travel/mount-rainier/115-preview.webp
+    width: 2268
+    height: 4032
+- id: north-cascades
+  title: North Cascades
+  region: Washington
+  photos:
+  - full: images/travel/north-cascades/092.jpg
+    preview: images/travel/north-cascades/092-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/north-cascades/090.jpg
+    preview: images/travel/north-cascades/090-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/north-cascades/091.jpg
+    preview: images/travel/north-cascades/091-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/north-cascades/093.jpg
+    preview: images/travel/north-cascades/093-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/north-cascades/094.jpg
+    preview: images/travel/north-cascades/094-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/north-cascades/095.jpg
+    preview: images/travel/north-cascades/095-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/north-cascades/096.jpg
+    preview: images/travel/north-cascades/096-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/north-cascades/097.jpg
+    preview: images/travel/north-cascades/097-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/north-cascades/098.jpg
+    preview: images/travel/north-cascades/098-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/north-cascades/099.jpg
+    preview: images/travel/north-cascades/099-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/north-cascades/100.webp
+    preview: images/travel/north-cascades/100-preview.webp
+    width: 4032
+    height: 3024
+- id: yosemite
+  title: Yosemite & the Sierra Nevada
+  region: California / Nevada
+  photos:
+  - full: images/travel/yosemite/084.jpg
+    preview: images/travel/yosemite/084-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/yosemite/081.jpg
+    preview: images/travel/yosemite/081-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/yosemite/082.jpg
+    preview: images/travel/yosemite/082-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/yosemite/083.jpg
+    preview: images/travel/yosemite/083-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/yosemite/085.webp
+    preview: images/travel/yosemite/085-preview.webp
+    width: 4192
+    height: 2358
+  - full: images/travel/yosemite/086.jpg
+    preview: images/travel/yosemite/086-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/yosemite/089.webp
+    preview: images/travel/yosemite/089-preview.webp
+    width: 4284
+    height: 5712
+  - full: images/travel/yosemite/087.webp
+    preview: images/travel/yosemite/087-preview.webp
+    width: 4284
+    height: 5282
+  - full: images/travel/yosemite/088.webp
+    preview: images/travel/yosemite/088-preview.webp
+    width: 4284
+    height: 5712
+- id: arches
+  title: Arches National Park
+  region: Utah
+  photos:
+  - full: images/travel/arches/067.jpg
+    preview: images/travel/arches/067-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/arches/070.webp
+    preview: images/travel/arches/070-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/arches/066.webp
+    preview: images/travel/arches/066-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/arches/062.jpg
+    preview: images/travel/arches/062-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/arches/063.jpg
+    preview: images/travel/arches/063-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/arches/064.jpg
+    preview: images/travel/arches/064-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/arches/065.jpg
+    preview: images/travel/arches/065-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/arches/068.jpg
+    preview: images/travel/arches/068-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/arches/069.webp
+    preview: images/travel/arches/069-preview.webp
+    width: 5712
+    height: 4284
+  - full: images/travel/arches/071.webp
+    preview: images/travel/arches/071-preview.webp
+    width: 5712
+    height: 4284
+- id: canyonlands
+  title: Canyonlands & Dead Horse Point
+  region: Utah
+  photos:
+  - full: images/travel/canyonlands/072.jpg
+    preview: images/travel/canyonlands/072-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/canyonlands/074.jpg
+    preview: images/travel/canyonlands/074-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/canyonlands/073.jpg
+    preview: images/travel/canyonlands/073-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/canyonlands/075.jpg
+    preview: images/travel/canyonlands/075-preview.webp
+    width: 3144
+    height: 4192
+  - full: images/travel/canyonlands/076.jpg
+    preview: images/travel/canyonlands/076-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/canyonlands/077.jpg
+    preview: images/travel/canyonlands/077-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/canyonlands/079.webp
+    preview: images/travel/canyonlands/079-preview.webp
+    width: 5712
+    height: 4284
+  - full: images/travel/canyonlands/078.jpg
+    preview: images/travel/canyonlands/078-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/canyonlands/080.webp
+    preview: images/travel/canyonlands/080-preview.webp
+    width: 5712
+    height: 3213
+  - full: images/travel/canyonlands/059.jpg
+    preview: images/travel/canyonlands/059-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/canyonlands/060.jpg
+    preview: images/travel/canyonlands/060-preview.webp
+    width: 4032
+    height: 2268
+- id: rocky-mountain
+  title: Rocky Mountain & Garden of the Gods
+  region: Colorado
+  photos:
+  - full: images/travel/rocky-mountain/051.jpg
+    preview: images/travel/rocky-mountain/051-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/050.jpg
+    preview: images/travel/rocky-mountain/050-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/041.jpg
+    preview: images/travel/rocky-mountain/041-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/042.jpg
+    preview: images/travel/rocky-mountain/042-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/043.jpg
+    preview: images/travel/rocky-mountain/043-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/044.jpg
+    preview: images/travel/rocky-mountain/044-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/045.jpg
+    preview: images/travel/rocky-mountain/045-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/046.jpg
+    preview: images/travel/rocky-mountain/046-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/047.jpg
+    preview: images/travel/rocky-mountain/047-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/048.jpg
+    preview: images/travel/rocky-mountain/048-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/rocky-mountain/049.jpg
+    preview: images/travel/rocky-mountain/049-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/rocky-mountain/052.jpg
+    preview: images/travel/rocky-mountain/052-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/rocky-mountain/053.jpg
+    preview: images/travel/rocky-mountain/053-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/054.jpg
+    preview: images/travel/rocky-mountain/054-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/039.jpg
+    preview: images/travel/rocky-mountain/039-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/035.jpg
+    preview: images/travel/rocky-mountain/035-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/036.jpg
+    preview: images/travel/rocky-mountain/036-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/rocky-mountain/037.jpg
+    preview: images/travel/rocky-mountain/037-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/rocky-mountain/038.jpg
+    preview: images/travel/rocky-mountain/038-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/rocky-mountain/040.jpg
+    preview: images/travel/rocky-mountain/040-preview.webp
+    width: 3024
+    height: 4032
+- id: monterey-big-sur
+  title: Monterey & Big Sur
+  region: California
+  photos:
+  - full: images/travel/monterey-big-sur/034.webp
+    preview: images/travel/monterey-big-sur/034-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/021.webp
+    preview: images/travel/monterey-big-sur/021-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/022.webp
+    preview: images/travel/monterey-big-sur/022-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/023.webp
+    preview: images/travel/monterey-big-sur/023-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/monterey-big-sur/024.webp
+    preview: images/travel/monterey-big-sur/024-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/025.webp
+    preview: images/travel/monterey-big-sur/025-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/026.webp
+    preview: images/travel/monterey-big-sur/026-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/027.webp
+    preview: images/travel/monterey-big-sur/027-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/028.webp
+    preview: images/travel/monterey-big-sur/028-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/029.webp
+    preview: images/travel/monterey-big-sur/029-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/monterey-big-sur/030.webp
+    preview: images/travel/monterey-big-sur/030-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/monterey-big-sur/031.webp
+    preview: images/travel/monterey-big-sur/031-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/monterey-big-sur/032.webp
+    preview: images/travel/monterey-big-sur/032-preview.webp
+    width: 2268
+    height: 4032
+  - full: images/travel/monterey-big-sur/033.webp
+    preview: images/travel/monterey-big-sur/033-preview.webp
+    width: 2268
+    height: 4032
+- id: new-york-city
+  title: New York City
+  region: New York
+  photos:
+  - full: images/travel/new-york-city/018.jpg
+    preview: images/travel/new-york-city/018-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/020.jpg
+    preview: images/travel/new-york-city/020-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/001.webp
+    preview: images/travel/new-york-city/001-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/new-york-city/002.webp
+    preview: images/travel/new-york-city/002-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/new-york-city/003.webp
+    preview: images/travel/new-york-city/003-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/004.webp
+    preview: images/travel/new-york-city/004-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/005.webp
+    preview: images/travel/new-york-city/005-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/006.webp
+    preview: images/travel/new-york-city/006-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/new-york-city/007.webp
+    preview: images/travel/new-york-city/007-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/008.webp
+    preview: images/travel/new-york-city/008-preview.webp
+    width: 4032
+    height: 3024
+  - full: images/travel/new-york-city/009.webp
+    preview: images/travel/new-york-city/009-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/010.webp
+    preview: images/travel/new-york-city/010-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/011.webp
+    preview: images/travel/new-york-city/011-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/012.webp
+    preview: images/travel/new-york-city/012-preview.webp
+    width: 3024
+    height: 4032
+  - full: images/travel/new-york-city/013.jpg
+    preview: images/travel/new-york-city/013-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/014.jpg
+    preview: images/travel/new-york-city/014-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/015.jpg
+    preview: images/travel/new-york-city/015-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/016.jpg
+    preview: images/travel/new-york-city/016-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/017.jpg
+    preview: images/travel/new-york-city/017-preview.webp
+    width: 4032
+    height: 2268
+  - full: images/travel/new-york-city/019.webp
+    preview: images/travel/new-york-city/019-preview.webp
+    width: 3024
+    height: 4032
