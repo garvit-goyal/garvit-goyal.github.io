@@ -20,7 +20,7 @@ I later joined Georgia Tech for an M.S. in Computational Science and Engineering
 
 **How Does Orthogonalization Adapt to the Neural Network Hessian Structure? A Gradient Self Outer-Product Analysis at Initialization**  
 Shenyang Deng, **Garvit Goyal**, Tianyu Pang, Shuhua Yu, and Yaoqing Yang.  
-*Under review at ICLR 2027.* | [Preprint](https://arxiv.org/abs/2610.28975)
+*Under review.* | [Preprint](https://arxiv.org/abs/2610.28975)
 
 **Before You Tune: Dataset Meta-Features as Indicators of Hyperparameter Optimization Outcomes**  
 **Garvit Goyal** and Avijit Maji.  
