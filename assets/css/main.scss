@@ -1215,16 +1215,22 @@ html[data-theme="light"] .site-theme-toggle:focus-visible {
   }
 }
 
-/* Accommodate Life & Travels as the fifth navigation link. */
+/* Evenly spaced navigation links */
 .site-nav {
-  grid-template-columns: repeat(4, 5.35rem) 7rem 2.25rem;
+  grid-template-columns: repeat(5, max-content) 2.25rem;
+  column-gap: 1.8rem;
 }
+
 @media screen and (max-width: 720px) {
   .site-nav {
-    grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.65fr) 2.15rem;
+    grid-template-columns: repeat(5, max-content) 2.15rem;
+    column-gap: 0.35rem;
+    justify-content: space-between !important;
+    width: 100% !important;
   }
-  .site-nav__link,
-  .site-nav__link:visited {
+
+  .site-nav__link {
+    white-space: nowrap;
     text-align: center;
   }
 }
