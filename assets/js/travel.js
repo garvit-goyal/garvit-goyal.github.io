@@ -101,101 +101,107 @@
     });
     previewAdjacent(i);
   }
-  async function rotateReveal(swap, direction = 1, time = 220) {
-    if (reduced.matches || typeof Element.prototype.animate !== 'function') {
-      swap();
-      return;
-    }
+  // Fixed diagonal cover, with the timings of Codrops' Rotated Unreveal.
+  // https://tympanus.net/Development/UnrevealEffects/
+  const viewer = dialog.querySelector('.travel-viewer');
+  const motionOK = () => !reduced.matches && typeof Element.prototype.animate === 'function';
+  const cubicOut = t => 1 - (1-t)**3;
+  const quintOut = t => 1 - (1-t)**5;
+  const expoOut = t => t === 1 ? 1 : 1 - 2**(-10*t);
 
+  // Sample the easing curve rather than approximating exponential easing with a bezier.
+  async function tween(el, frame, duration, easing, delay = 0) {
+    const frames = Array.from({length: 61}, (_, i) => ({
+      ...frame(easing(i/60)), offset: i/60
+    }));
+    const animation = el.animate(frames, {duration, delay, fill: 'both', easing: 'linear'});
+    try { await animation.finished; } catch (_) {}
+    finally {
+      Object.assign(el.style, frame(1));
+      animation.cancel();
+    }
+  }
+
+  function diagonalCover() {
     const mask = document.createElement('div');
     mask.className = 'travel-rotated-mask';
-    mask.setAttribute('aria-hidden', 'true');
-
+    mask.setAttribute('aria-hidden','true');
     const panel = document.createElement('div');
     panel.className = 'travel-rotated-panel';
     mask.append(panel);
+    dialog.prepend(mask);
+    return {mask, panel};
+  }
+  const coverFrame = x => ({transform: 'translate(-50%, -50%) rotate(45deg) translateX(' + x + '%)'});
 
-    const size = Math.ceil(Math.hypot(window.innerWidth, window.innerHeight) * 1.1);
-    const distance = size * 0.75 + window.innerWidth / 2 + 8;
-    panel.style.width = size + 'px';
-    panel.style.height = size + 'px';
-
-    const frame = (x, angle) =>
-      'translate(-50%, -50%) translateX(' + x + 'px) rotate(' + angle + 'deg)';
-
-    const start = frame(-direction * distance, -direction * 18);
-    const middle = frame(0, 0);
-    const end = frame(direction * distance, direction * 18);
-
-    const mount = () => (dialog.open ? dialog : document.body).append(mask);
-
-    async function sweep(from, to, easing) {
-      panel.style.transform = from;
-      try {
-        const animation = panel.animate(
-          [{ transform: from }, { transform: to }],
-          { duration: time, easing, fill: 'forwards' }
-        );
-        await animation.finished;
-        animation.cancel();
-      } catch (_) {}
-      panel.style.transform = to;
-    }
-
-    panel.style.transform = start;
-    mount();
-
-    try {
-      await sweep(start, middle, 'cubic-bezier(0.5, 0, 0.75, 0)');
-      swap();
-      mount();
-      await sweep(middle, end, 'cubic-bezier(0.25, 1, 0.5, 1)');
-    } finally {
-      mask.remove();
-    }
+  // Diagonal clipping in screen coordinates: a moving 45-degree edge,
+  // without rotating or resizing the photograph.
+  function diagonalFrame(el, progress, reverse = false) {
+    const {width:w,height:h} = el.getBoundingClientRect();
+    const d = w + h + 4;
+    const k = (w+h)*progress;
+    const point = (x,y) => x+'px '+y+'px';
+    const points = reverse
+      ? [point(d,d),point(k-d,d),point(d,k-d)]
+      : [point(-d,-d),point(k+d,-d),point(-d,k+d)];
+    return {clipPath:'polygon('+points.join(',')+')'};
   }
 
   async function open(a, card) {
     if (dialog.open || moving) return;
-    album = a;
-    trigger = card;
-    moving = true;
+    album = a; trigger = card; moving = true;
     oldOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-
+    let cover;
     try {
-      await rotateReveal(() => {
-        dialog.showModal();
-        dialog.classList.add('is-open');
-        show(0);
-      }, 1, 230);
+      dialog.showModal();
+      show(0);
+      if (motionOK()) {
+        cover = diagonalCover();
+        Object.assign(cover.panel.style,coverFrame(-100));
+        Object.assign(viewer.style,diagonalFrame(viewer,0));
+        await Promise.all([
+          tween(cover.panel,p=>coverFrame(-100+100*p),1100,cubicOut),
+          tween(viewer,p=>diagonalFrame(viewer,p),1100,expoOut,300)
+        ]);
+      }
+      dialog.classList.add('is-open');
     } finally {
+      viewer.style.clipPath = '';
+      if (cover) cover.mask.remove();
       moving = false;
       if (!dialog.open) document.body.style.overflow = oldOverflow;
     }
-
-    if (dialog.open) close.focus({ preventScroll: true });
+    if (dialog.open) close.focus({preventScroll:true});
   }
 
   async function dismiss() {
     if (!dialog.open || moving) return;
     moving = true;
-
+    let cover;
     try {
-      await rotateReveal(() => {
-        ++generation;
-        resetZoom();
+      ++generation;
+      resetZoom();
+      if (motionOK()) {
+        cover = diagonalCover();
+        Object.assign(cover.panel.style,coverFrame(0));
         dialog.classList.remove('is-open');
-        dialog.close();
-        photo.removeAttribute('src');
-        document.body.style.overflow = oldOverflow;
-        preload.clear();
-      }, -1, 230);
+        await Promise.all([
+          tween(viewer,p=>diagonalFrame(viewer,p,true),1000,quintOut),
+          tween(cover.panel,p=>coverFrame(100*p),1000,cubicOut,400)
+        ]);
+      }
     } finally {
+      dialog.classList.remove('is-open');
+      dialog.close();
+      viewer.style.clipPath = '';
+      if (cover) cover.mask.remove();
+      photo.removeAttribute('src');
+      document.body.style.overflow = oldOverflow;
+      preload.clear();
       moving = false;
+      trigger.focus({preventScroll:true});
     }
-
-    trigger.focus({ preventScroll: true });
   }
 
   async function change(delta) {
@@ -203,10 +209,25 @@
     const i = index + delta;
     if (i < 0 || i >= album.photos.length) return;
     moving = true;
-
+    let previous;
     try {
-      await rotateReveal(() => show(i), delta > 0 ? 1 : -1, 155);
+      if (motionOK()) {
+        resetZoom();
+        previous = wrap.cloneNode(true);
+        previous.classList.add('travel-previous-photo');
+        previous.setAttribute('aria-hidden','true');
+        stage.prepend(previous);
+        wrap.classList.add('travel-photo-reveal');
+        Object.assign(wrap.style,diagonalFrame(wrap,delta>0?0:1,delta<0));
+      }
+      show(i);
+      if (previous) {
+        await tween(wrap,p=>diagonalFrame(wrap,delta>0?p:1-p,delta<0),1100,expoOut);
+      }
     } finally {
+      wrap.style.clipPath = '';
+      wrap.classList.remove('travel-photo-reveal');
+      if (previous) previous.remove();
       moving = false;
     }
   }
