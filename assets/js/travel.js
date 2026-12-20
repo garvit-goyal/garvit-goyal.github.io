@@ -5,7 +5,7 @@
   // Discourage casual saving of the travel images; leave all other controls alone.
   const travelImageOnly = event => {
     if (event.target instanceof Element &&
-        event.target.matches('.travel-cover img, .travel-photo, .travel-fly')) {
+        event.target.matches('.travel-cover img, .travel-photo')) {
       event.preventDefault();
     }
   };
@@ -101,49 +101,114 @@
     });
     previewAdjacent(i);
   }
-  function imageRect(p) {
-    const r = stage.getBoundingClientRect();
-    const ratio = Math.min(r.width/p.width,r.height/p.height);
-    const w = p.width*ratio, h = p.height*ratio;
-    return {left:r.left+(r.width-w)/2,top:r.top+(r.height-h)/2,width:w,height:h};
+  async function rotateReveal(swap, direction = 1, time = 220) {
+    if (reduced.matches || typeof Element.prototype.animate !== 'function') {
+      swap();
+      return;
+    }
+
+    const mask = document.createElement('div');
+    mask.className = 'travel-rotated-mask';
+    mask.setAttribute('aria-hidden', 'true');
+
+    const panel = document.createElement('div');
+    panel.className = 'travel-rotated-panel';
+    mask.append(panel);
+
+    const size = Math.ceil(Math.hypot(window.innerWidth, window.innerHeight) * 1.1);
+    const distance = size * 0.75 + window.innerWidth / 2 + 8;
+    panel.style.width = size + 'px';
+    panel.style.height = size + 'px';
+
+    const frame = (x, angle) =>
+      'translate(-50%, -50%) translateX(' + x + 'px) rotate(' + angle + 'deg)';
+
+    const start = frame(-direction * distance, -direction * 18);
+    const middle = frame(0, 0);
+    const end = frame(direction * distance, direction * 18);
+
+    const mount = () => (dialog.open ? dialog : document.body).append(mask);
+
+    async function sweep(from, to, easing) {
+      panel.style.transform = from;
+      try {
+        const animation = panel.animate(
+          [{ transform: from }, { transform: to }],
+          { duration: time, easing, fill: 'forwards' }
+        );
+        await animation.finished;
+        animation.cancel();
+      } catch (_) {}
+      panel.style.transform = to;
+    }
+
+    panel.style.transform = start;
+    mount();
+
+    try {
+      await sweep(start, middle, 'cubic-bezier(0.5, 0, 0.75, 0)');
+      swap();
+      mount();
+      await sweep(middle, end, 'cubic-bezier(0.25, 1, 0.5, 1)');
+    } finally {
+      mask.remove();
+    }
   }
-  function rectToFrame(r) {return {left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'};}
-  async function fly(src, from, to, closing) {
-    if (reduced.matches || !from.width || !to.width || typeof Element.prototype.animate !== 'function') return;
-    const ghost = new Image(); ghost.src = src; ghost.className = 'travel-fly'; ghost.alt = '';
-    Object.assign(ghost.style,rectToFrame(from));
-    dialog.append(ghost);
-    const a = ghost.animate([{...rectToFrame(from),borderRadius:closing?'2px':'8px'},{...rectToFrame(to),borderRadius:closing?'8px':'2px'}],{duration:310,easing:'cubic-bezier(.22,.8,.22,1)',fill:'forwards'});
-    try {await a.finished;} catch (_) {} finally {ghost.remove();}
-  }
-  async function open(a,card) {
+
+  async function open(a, card) {
     if (dialog.open || moving) return;
-    album = a; trigger = card; moving = true; const cover = card.querySelector('.travel-cover');
-    const start = cover.getBoundingClientRect();
-    oldOverflow = document.body.style.overflow; document.body.style.overflow = 'hidden';
-    dialog.classList.add('is-moving'); dialog.showModal();
-    show(0); dialog.classList.add('is-open');
-    const finish = imageRect(a.photos[0]);
-    await fly(url(a.photos[0].preview), start, finish, false);
-    dialog.classList.remove('is-moving'); moving = false; close.focus({preventScroll:true});
+    album = a;
+    trigger = card;
+    moving = true;
+    oldOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+
+    try {
+      await rotateReveal(() => {
+        dialog.showModal();
+        dialog.classList.add('is-open');
+        show(0);
+      }, 1, 230);
+    } finally {
+      moving = false;
+      if (!dialog.open) document.body.style.overflow = oldOverflow;
+    }
+
+    if (dialog.open) close.focus({ preventScroll: true });
   }
+
   async function dismiss() {
     if (!dialog.open || moving) return;
-    moving = true; ++generation; resetZoom();
-    const target = trigger.querySelector('.travel-cover').getBoundingClientRect();
-    const current = imageRect(album.photos[index]);
-    const cover = album.photos[0];
-    // Return to the destination cover, even when the viewer is on another photo.
-    dialog.classList.add('is-moving'); dialog.classList.remove('is-open');
-    await fly(url(cover.preview), current, target, true);
-    dialog.close(); dialog.classList.remove('is-moving'); photo.removeAttribute('src');
-    document.body.style.overflow = oldOverflow; moving = false;
-    trigger.focus({preventScroll:true}); preload.clear();
+    moving = true;
+
+    try {
+      await rotateReveal(() => {
+        ++generation;
+        resetZoom();
+        dialog.classList.remove('is-open');
+        dialog.close();
+        photo.removeAttribute('src');
+        document.body.style.overflow = oldOverflow;
+        preload.clear();
+      }, -1, 230);
+    } finally {
+      moving = false;
+    }
+
+    trigger.focus({ preventScroll: true });
   }
-  function change(delta) {
+
+  async function change(delta) {
     if (!dialog.open || moving) return;
     const i = index + delta;
-    if (i >= 0 && i < album.photos.length) show(i);
+    if (i < 0 || i >= album.photos.length) return;
+    moving = true;
+
+    try {
+      await rotateReveal(() => show(i), delta > 0 ? 1 : -1, 155);
+    } finally {
+      moving = false;
+    }
   }
   close.addEventListener('click',dismiss); prev.addEventListener('click',()=>change(-1)); next.addEventListener('click',()=>change(1)); zoom.addEventListener('click',toggleZoom);
   dialog.addEventListener('cancel', e => {e.preventDefault();dismiss();});
