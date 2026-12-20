@@ -3,5 +3,8 @@ main:
     url: /projects/
   - title: "Timeline"
     url: /timeline/
+  - title: "Life & Travels"
+    url: /travel/
   - title: "CV"
     url: /files/Garvit_Goyal_CV.pdf
+   
