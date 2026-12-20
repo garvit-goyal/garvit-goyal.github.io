@@ -1235,3 +1235,20 @@ html[data-theme="light"] .site-theme-toggle:focus-visible {
   }
 }
 
+/* Consistent spacing between profile sidebar entries */
+.author__urls li {
+  margin: 0 0 0.55rem !important;
+  padding: 0 !important;
+  min-height: 1.25rem;
+}
+
+.author__urls li > a {
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 1.25rem;
+}
+
+.author__urls li:last-child {
+  margin-bottom: 0 !important;
+}
+
